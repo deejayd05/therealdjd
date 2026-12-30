@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dee Jay D | Weddings, Birthdays, Schools</title>
+<style>
+*{box-sizing:border-box}body{margin:0;padding-bottom:64px;font-family:Arial,sans-serif;background:#000;color:#fff;text-align:center}
+.hero{padding:30px 20px 40px;background:#000}
+.logo{width:170px;height:170px;object-fit:cover;border-radius:50%;border:3px solid #e50914}
+.small{letter-spacing:3px;font-size:12px}.hero h2{margin:8px 0;font-size:22px}
+.red{color:#e50914;font-style:italic}
+.btn{display:block;max-width:420px;margin:14px auto;background:#e50914;color:#fff;padding:16px;border-radius:10px;font-weight:bold;text-decoration:none;border:0;width:100%;font-size:17px;cursor:pointer}
+.outline{background:rgba(0,0,0,.7);border:1px solid #777}
+.phone{font-size:28px;font-weight:bold;color:#fff;text-decoration:none}
+section{padding:20px;max-width:560px;margin:auto}
+.card{height:150px;border-radius:14px;margin:14px 0;padding:20px;text-align:left;display:flex;flex-direction:column;justify-content:center;background-size:cover;background-position:center;border:1px solid #333;cursor:pointer}
+.card h3{font-size:36px;font-style:italic;margin:0;text-shadow:2px 2px 6px #000}
+.card p{margin:4px 0;text-shadow:1px 1px 4px #000}
+.w{background-image:linear-gradient(90deg,rgba(0,0,0,.85),transparent),url('https://images.unsplash.com/photo-1519741497674-611481863552?w=1000')}
+.b{background-image:linear-gradient(90deg,rgba(0,0,0,.85),transparent),url('https://images.unsplash.com/photo-1530103862676-de8c9debad1d?w=1000')}
+.s{background-image:linear-gradient(90deg,rgba(0,0,0,.85),transparent),url('https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?w=1000')}
+.e{background-image:linear-gradient(90deg,rgba(0,0,0,.85),transparent),url('dj.jpg')}
+.setup{background-image:linear-gradient(90deg,rgba(0,0,0,.85),transparent),url('setup5.jpg')}
+.gallery,.hidden{display:none;text-align:left;line-height:1.6}
+.gallery img,.gallery video{width:100%;border-radius:12px;margin:8px 0}
+input,select,textarea{width:100%;padding:15px;margin:7px 0;border-radius:8px;border:0;font-size:16px;font-family:Arial,sans-serif}
+.review{border:1px dashed #666;border-radius:12px;padding:25px;color:#ccc}
+.stars{display:flex;flex-direction:row-reverse;justify-content:center;gap:6px;margin:10px 0}
+.stars input{display:none}
+.stars label{font-size:42px;color:#555;cursor:pointer}
+.stars input:checked~label,.stars label:hover,.stars label:hover~label{color:#ffc107}
+.contact{display:flex;margin-bottom:14px}.contact a{flex:1;padding:17px 8px;color:#fff;font-weight:bold;text-decoration:none}
+.msg{background:#0084ff}.call{background:#e50914}
+</style>
+<script>
+function toggle(id){var x=document.getElementById(id);x.style.display=x.style.display=='block'?'none':'block'}
+</script>
+</head><body>
+<div class="hero">
+<img class="logo" src="logo.jpg" alt="Dee Jay D">
+<img src="dj.jpg" style="width:100%;height:320px;object-fit:cover;border-radius:14px;margin:18px 0">
+<div class="contact">
+<a class="msg" href="https://m.me/deejay.d.71">💬 Messenger</a>
+<a class="call" href="tel:8704211104">📞 Call or Text</a>
+</div>
+<p class="small">EST. 1997</p>
+<h2>Weddings • Birthdays • Schools</h2>
+<h2 class="red">Special Events</h2>
+<p><i>for All Occasions</i><br>📍 Available to travel</p>
+<button class="btn outline" onclick="toggle('bioText')">Bio +</button>
+<div id="bioText" class="hidden" style="max-width:520px;margin:auto;text-align:left;line-height:1.7">
+<p>I have had a love for music all my life. I was raised on old rock &amp; roll, country and Motown, and then hip-hop entered my life, and then so did DJing. I just happened to be in the right place at the right time when I got my first DJ job. I started in clubs in Missouri, my biggest club was in Branson. Then moved to Arkansas to DJ clubs there. The clubs started the word of mouth for my wedding gigs, and word has been spreading since 1997 and still going. I do more private events than anything, but if I can just make people vibe and have a good time, then that makes me feel good and I've done my job.</p>
+</div>
+<a class="btn" href="#check">📅 Check Your Date</a>
+<a class="phone" href="tel:8704211104">📞 870-421-1104</a>
+</div>
+
+<section>
+<div class="card w" onclick="toggle('weddings')"><h3>Weddings</h3><p>Packed dance floor.<br>Unforgettable night. →</p></div>
+<div id="weddings" class="gallery">
+<video controls src="wedding1.mp4"></video><video controls src="wedding2.mp4"></video><video controls src="wedding3.mp4"></video><video controls src="wedding4.mp4"></video><video controls src="wedding5.mp4"></video><video controls src="wedding6.mp4"></video>
+</div>
+
+<div class="card b" onclick="toggle('birthdays')"><h3>Birthdays</h3><p>Party crowd. Big energy.<br>All ages. →</p></div>
+<div id="birthdays" class="gallery">
+<img src="birthday1.jpg"><img src="birthday2.jpg"><img src="birthday3.jpg"><video controls src="birthday1.mp4"></video>
+</div>
+
+<div class="card s" onclick="toggle('schools')"><h3>Schools</h3><p>Prom. Gym dance.<br>School events. →</p></div>
+<div id="schools" class="gallery">
+<img src="school1.jpg"><img src="school2.jpg"><img src="school3.jpg"><img src="school4.jpg"><img src="school5.jpg"><img src="school6.jpg"><video controls src="school1.mp4"></video><video controls src="school2.mp4"></video>
+</div>
+
+<div class="card e" onclick="toggle('special')"><h3>Special Events</h3><p>DJ booth. Lights.<br>Sound. Full setup. →</p></div>
+<div id="special" class="gallery"><p style="text-align:center">Photos coming soon</p></div>
+
+<div class="card setup" onclick="toggle('mysetup')"><h3>My Setup</h3><p>Different setups.<br>Any size event. →</p></div>
+<div id="mysetup" class="gallery">
+<img src="setup1.jpg"><img src="setup2.jpg"><img src="setup3.jpg"><img src="setup4.jpg"><img src="setup5.jpg">
+</div>
+</section>
+
+<section id="check">
+<h2>Check <span class="red">Your Date</span></h2>
+<p>Tell us about your event and we'll check availability right away.</p>
+<form action="https://formsubmit.co/deejayd05@yahoo.com" method="POST">
+<input type="hidden" name="_subject" value="New date check from Dee Jay D site">
+<input name="name" placeholder="👤 Name" required>
+<input name="phone" placeholder="📞 Phone" required>
+<input name="date" type="date" required>
+<select name="event"><option>Wedding</option><option>Birthday</option><option>School</option><option>Special Event</option></select>
+<button class="btn" type="submit">🔍 Check Availability</button>
+</form>
+</section>
+
+<section>
+<h2><i>Reviews</i></h2>
+<div class="review">💬<br><b>No reviews yet.</b><br>Be the first to share your experience!</div>
+<button class="btn" onclick="toggle('reviewForm')">★ Leave a Review</button>
+<form id="reviewForm" class="hidden" action="https://formsubmit.co/deejayd05@yahoo.com" method="POST">
+<input type="hidden" name="_subject" value="New review to approve for Dee Jay D">
+<input name="name" placeholder="👤 Your name" required>
+<p>Tap your stars:</p>
+<div class="stars">
+<input type="radio" id="star5" name="stars" value="5 stars" required><label for="star5">★</label>
+<input type="radio" id="star4" name="stars" value="4 stars"><label for="star4">★</label>
+<input type="radio" id="star3" name="stars" value="3 stars"><label for="star3">★</label>
+<input type="radio" id="star2" name="stars" value="2 stars"><label for="star2">★</label>
+<input type="radio" id="star1" name="stars" value="1 star"><label for="star1">★</label>
+</div>
+<textarea name="review" rows="5" placeholder="Write your review" required></textarea>
+<button class="btn" type="submit">Submit Review</button>
+</form>
+<div class="contact">
+<a class="msg" href="https://m.me/deejay.d.71">💬 Messenger</a>
+<a class="call" href="tel:8704211104">📞 Call or Text</a>
+</div>
+<img class="logo" style="width:130px;height:130px" src="logo.jpg" alt="Dee Jay D">
+<p class="small">WEDDINGS • BIRTHDAYS • SCHOOLS • SPECIAL EVENTS</p>
+</section>
+</body></html>
